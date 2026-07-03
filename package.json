@@ -1,0 +1,20 @@
+{
+  "name": "edge-capi-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Server-side tracking gateway for Meta Conversions API on Cloudflare Workers.",
+  "workspaces": [
+    "worker",
+    "frontend"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "dev:worker": "npm run dev -w worker",
+    "dev:frontend": "npm run dev -w frontend",
+    "typecheck": "npm run typecheck -w worker && npm run typecheck -w frontend",
+    "build": "npm run build -w worker && npm run build -w frontend"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
