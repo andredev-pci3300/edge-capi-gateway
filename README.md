@@ -1,6 +1,6 @@
 # Edge CAPI Gateway
 
-Server-Side Tracking Gateway para envio de eventos de conversão à Meta Conversions API usando Cloudflare Workers. O projeto simula uma landing page de Direct Response que não carrega pixel, SDK ou script de terceiros no navegador; ela apenas envia um `POST` para um Worker, que normaliza o payload e encaminha o evento pelo lado do servidor.
+Server-Side Tracking Gateway para envio de eventos de conversão à Meta Conversions API usando Cloudflare Workers. O projeto simula uma landing page DR que não carrega pixel, SDK ou script de terceiros no navegador; ela apenas envia um `POST` para um Worker, que normaliza o payload e encaminha o evento pelo lado do servidor.
 
 ## Visão Geral
 
